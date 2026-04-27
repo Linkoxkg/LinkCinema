@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinkCinema — Кинотеатр Бишкек 2026</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!--  НАВИГАЦИЯ  -->
+<nav class="nav">
+  <a class="nav-logo" href="index.html">Link<span>Cinema</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html#films">Афиша</a></li>
+    <li><a href="schedule.html">Расписание</a></li>
+    <li><a href="index.html#promos">Акции</a></li>
+    <li><a href="about.html">О нас</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:.8rem">
+    <a class="nav-btn" href="schedule.html">Купить билет</a>
+    <button class="burger" onclick="toggleBurger()" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!--  ГЕРОЙ-СЛАЙДЕР  -->
+<section class="hero">
+  <div class="slides-track" id="slidesTrack"></div>
+  <div class="hero-ctrl">
+    <button class="hero-arrow" onclick="prevSlide()">&#8592;</button>
+    <button class="hero-arrow" onclick="nextSlide()">&#8594;</button>
+  </div>
+  <div class="hero-dots" id="heroDots"></div>
+</section>
+
+<!--  АФИША  -->
+<section class="section" id="films">
+  <div class="sec-head">
+    <h2>🎬 Сейчас в прокате</h2>
+    <a href="schedule.html">Все сеансы →</a>
+  </div>
+  <div class="films-grid" id="filmsGrid"></div>
+</section>
+
+<!--  РАСПИСАНИЕ  -->
+<section class="section" id="schedule">
+  <div class="sec-head"><h2>🗓 Расписание сеансов</h2></div>
+  <div class="schedule-wrap">
+    <div class="date-tabs" id="dateTabs"></div>
+    <div class="session-list" id="sessionList"></div>
+  </div>
+</section>
+
+<!--  АКЦИИ  -->
+<section class="section" id="promos">
+  <div class="sec-head"><h2>🎁 Акции</h2></div>
+  <div class="promos-grid" id="promosGrid"></div>
+</section>
+
+<!--  ФУТЕР  -->
+<footer class="footer">
+  <div class="footer-logo">LinkCinema</div>
+  <p>Бишкек, 2026 · Все права защищены</p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

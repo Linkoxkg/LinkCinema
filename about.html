@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О нас — LinkCinema</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav-logo" href="index.html">Link<span>Cinema</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html#films">Афиша</a></li>
+    <li><a href="schedule.html">Расписание</a></li>
+    <li><a href="index.html#promos">Акции</a></li>
+    <li><a href="about.html" class="active">О нас</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:.8rem">
+    <a class="nav-btn" href="schedule.html">Купить билет</a>
+    <button class="burger" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<main class="section" style="padding-top:5rem">
+  <div class="sec-head">
+    <h2>📍 О нас</h2>
+    <a href="index.html">← На главную</a>
+  </div>
+
+  <div class="about-grid">
+    <div>
+      <h3 style="color:var(--accent2);margin-bottom:.7rem;font-size:1.1rem">LinkCinema Bishkek</h3>
+      <p style="color:var(--muted);font-size:.87rem;line-height:1.7;margin-bottom:1rem">
+        Современный кинотеатр в центре Бишкека. Лазерные проекторы 4K,
+        Dolby Atmos, широкий выбор фильмов — от мировых блокбастеров до авторского кино.
+      </p>
+      <div style="display:flex;flex-direction:column;gap:.4rem;font-size:.84rem;color:var(--muted)">
+        <span>📍 ул. Чуй 123, Бишкек</span>
+        <span>📞 +996 312 000-000</span>
+        <span>🕐 Ежедневно 10:00 – 01:00</span>
+        <span>✉️ info@linkcinema.kg</span>
+      </div>
+    </div>
+    <div>
+      <div class="about-hall"><h4>Зал 1 — Dolby Atmos</h4><p>96 мест · 4K лазер · Большой экран</p></div>
+      <div class="about-hall"><h4>Зал 2 — VIP</h4><p>40 мест · Кресла-реклайнеры · Обслуживание у места</p></div>
+      <div class="about-hall" style="margin-bottom:0"><h4>Зал 3 — Стандарт</h4><p>80 мест · Хороший звук · Доступные цены</p></div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-logo">LinkCinema</div>
+  <p>Бишкек, 2026 · Все права защищены</p>
+</footer>
+
+</body>
+</html>

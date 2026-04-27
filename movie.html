@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Фильм — LinkCinema</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav-logo" href="index.html">Link<span>Cinema</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html#films">Афиша</a></li>
+    <li><a href="schedule.html">Расписание</a></li>
+    <li><a href="index.html#promos">Акции</a></li>
+    <li><a href="about.html">О нас</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:.8rem">
+    <a class="nav-btn" href="schedule.html">Купить билет</a>
+    <button class="burger" onclick="toggleBurger()" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<main id="movieContent" style="padding-top:62px">
+  <!-- Герой-фон -->
+  <div class="fp-hero" id="movieHero"></div>
+
+  <div class="fp-body">
+    <div class="fp-poster" id="moviePoster"></div>
+    <div class="fp-info"  id="movieInfo"></div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-logo">LinkCinema</div>
+  <p>Бишкек, 2026 · Все права защищены</p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/movie.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Выбор мест — LinkCinema</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav-logo" href="index.html">Link<span>Cinema</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html#films">Афиша</a></li>
+    <li><a href="schedule.html">Расписание</a></li>
+    <li><a href="index.html#promos">Акции</a></li>
+    <li><a href="about.html">О нас</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:.8rem">
+    <a class="nav-btn" href="schedule.html">Купить билет</a>
+    <button class="burger" onclick="toggleBurger()" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<main class="section" style="padding-top:5rem" id="seatsContent">
+
+  <div class="seats-page-wrap">
+    <!-- Заголовок сеанса -->
+    <div class="seats-mhead">
+      <h2 id="seatsTitle">Выбор мест</h2>
+      <div class="seats-info-bar" id="seatsInfo"></div>
+    </div>
+
+    <!-- Экран -->
+    <div class="screen-wrap">
+      <div class="screen-line"></div>
+      <div class="screen-label">Экран</div>
+    </div>
+
+    <!-- Сетка мест -->
+    <div class="seats-area">
+      <div id="seatsGrid"></div>
+    </div>
+
+    <!-- Легенда -->
+    <div class="seat-legend">
+      <div class="leg-item">
+        <div class="leg-dot" style="background:linear-gradient(160deg,#112240,#0c1a2e);border:1px solid rgba(58,175,255,.15)"></div>
+        Свободно
+      </div>
+      <div class="leg-item">
+        <div class="leg-dot" style="background:rgba(22,45,82,.4);opacity:.5"></div>
+        Занято
+      </div>
+      <div class="leg-item">
+        <div class="leg-dot" style="background:linear-gradient(135deg,#ffc840,#e07c10)"></div>
+        Выбрано
+      </div>
+    </div>
+
+    <!-- Панель бронирования -->
+    <div class="booking-bar">
+      <div>
+        <div class="booking-text" id="chosenInfo">Выберите места</div>
+        <div class="booking-total" id="totalPrice">0 сом</div>
+      </div>
+      <button class="btn-gold" id="bookBtn" disabled onclick="confirmBooking()">Забронировать</button>
+    </div>
+  </div>
+
+</main>
+
+<!--  МОДАЛ: ПОДТВЕРЖДЕНИЕ  -->
+<div class="overlay" id="confOverlay" onclick="closeOverlay('confOverlay')">
+  <div class="modal conf-modal" onclick="event.stopPropagation()">
+    <button class="mclose" onclick="closeOverlay('confOverlay')">✕</button>
+    <div class="conf-icon">✅</div>
+    <div class="conf-title">Бронирование успешно!</div>
+    <div class="conf-sub">Покажите этот экран кассиру при входе</div>
+    <div class="ticket" id="ticketContent"></div>
+    <a class="btn-prim" style="width:100%;display:block;text-align:center"
+      href="schedule.html">Вернуться к расписанию</a>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-logo">LinkCinema</div>
+  <p>Бишкек, 2026 · Все права защищены</p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/seats.js"></script>
+</body>
+</html>
